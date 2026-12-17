@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vignarth Gowda · Portfolio</title>
+<meta name="description" content="Launch films, explainers and social videos for crypto, prediction markets and Hyperliquid by Vignarth Gowda.">
+<meta property="og:title" content="Vignarth Gowda · Portfolio">
+<meta property="og:description" content="Launch films, explainers and social videos for crypto products.">
+<meta property="og:image" content="palliora_defi_brand.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0a0a; --bg2:#111; --fg:#f4f4f2; --muted:#a3a3a0; --line:#242424; --accent:#d6f55a; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; line-height:1.5; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+  header.nav { display:flex; justify-content:space-between; align-items:center; padding: 22px 0; font-size:14px; color:var(--muted); }
+  header.nav .brand { color:var(--fg); font-weight:600; letter-spacing:.01em; }
+  header.nav nav a { margin-left: 22px; text-decoration:none; }
+  header.nav nav a:hover { color:var(--fg); }
+  .hero { display:grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items:end; padding: 64px 0 48px; }
+  h1 { font-size: clamp(56px, 9vw, 124px); line-height:.92; letter-spacing:-.04em; margin:0; font-weight:800; }
+  .hero p { color: var(--muted); font-size: 18px; margin: 0 0 22px; max-width: 520px; }
+  .hero p strong { color: var(--fg); font-weight: 500; }
+  .links { display:flex; flex-wrap:wrap; gap: 12px; align-items:center; }
+  .btn { display:inline-block; padding: 10px 18px; border-radius: 999px; background: var(--accent); color:#0a0a0a; font-weight:600; text-decoration:none; font-size:15px; }
+  .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--line); }
+  .btn:hover { opacity:.9; }
+  .feature { position:relative; border-radius: 18px; overflow:hidden; background:#000; border:1px solid var(--line); }
+  .feature video { display:block; width:100%; aspect-ratio: 16/9; object-fit: cover; background:#000; }
+  .feature .cap { position:absolute; left:0; right:0; bottom:0; padding: 56px 24px 20px; background: linear-gradient(to top, rgba(0,0,0,.82), rgba(0,0,0,0)); pointer-events:none; }
+  .feature .cap h3 { margin:0 0 4px; font-size: 20px; }
+  .feature .cap p { margin:0; color:#d4d4d2; font-size:14px; max-width: 640px; }
+  section { padding: 72px 0 8px; }
+  h2 { font-size: clamp(30px, 4vw, 46px); letter-spacing:-.03em; margin: 0 0 10px; font-weight:700; }
+  .lead { color: var(--muted); margin: 0 0 32px; max-width: 680px; font-size: 17px; }
+  .grid { display:grid; gap: 36px 28px; }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+  .grid.three { grid-template-columns: repeat(3, 1fr); }
+  .card video { display:block; width:100%; border-radius: 14px; background:#050505; border:1px solid var(--line); }
+  .card.wide video { aspect-ratio: 16/9; }
+  .card.tall video { aspect-ratio: 4/5; object-fit: contain; }
+  .card.square video { aspect-ratio: 1/1; object-fit: contain; max-width: 560px; margin: 0 auto; }
+  .grid.two { align-items: start; }
+  .subnav { display:flex; flex-wrap:wrap; gap: 10px; margin-top: 18px; }
+  .subnav a { font-size: 14px; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
+  .subnav a:hover { color: var(--fg); }
+  .card h3 { margin: 16px 0 4px; font-size: 19px; font-weight:600; display:flex; justify-content:space-between; gap:12px; }
+  .card h3 .dur { color: var(--muted); font-weight:500; font-size:14px; font-variant-numeric: tabular-nums; }
+  .card p { margin:0; color: var(--muted); font-size: 15px; }
+  .feed { background: #f1a6ee; color: #141414; margin-top: 80px; padding: 72px 0 80px; }
+  .feed .lead, .feed .card p, .feed .card h3 .dur { color: #3a2a39; }
+  .feed .card video { border-color: rgba(0,0,0,.12); }
+  .other { display:grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items:center; }
+  .craft { display:grid; grid-template-columns: repeat(3, 1fr); gap: 28px; border-top: 1px solid var(--line); padding-top: 36px; margin-top: 72px; }
+  .craft h3 { margin: 0 0 6px; font-size: 17px; }
+  .craft p { margin: 0; color: var(--muted); font-size: 15px; }
+  footer { margin-top: 80px; border-top: 1px solid var(--line); padding: 36px 0 48px; display:flex; justify-content:space-between; gap: 20px; flex-wrap:wrap; align-items:center; color: var(--muted); font-size: 15px; }
+  footer .links a { text-decoration:none; }
+  @media (max-width: 860px) {
+    .hero, .other { grid-template-columns: 1fr; gap: 28px; }
+    .grid.two, .grid.three, .craft { grid-template-columns: 1fr; }
+    .hero { padding-top: 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <span class="brand">Vignarth Gowda · Portfolio</span>
+    <nav><a href="#work">Palliora</a><a href="#prediction">Prediction markets</a><a href="#hyperliquid">Hyperliquid</a><a href="#ecosystem">Ecosystem</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <h1>Vignarth<br>Gowda</h1>
+    <div>
+      <p>I make launch films, explainers and social videos for crypto products. Most of this reel is for Palliora, where I built the brand from zero and launched private trading on Hyperliquid and Ethereum.</p>
+      <div class="links">
+        <a class="btn" href="https://www.linkedin.com/in/vignarth-gowda-1692791a3/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="mailto:vignarth@gmail.com">vignarth@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature">
+    <video src="palliora_defi_brand.mp4" poster="palliora_defi_brand.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Palliora DeFi brand film"></video>
+    <div class="cap">
+      <h3>Palliora DeFi brand film</h3>
+      <p>Every exit on a public chain gets watched. This film shows Palliora keeping your wallet out of it.</p>
+    </div>
+  </div>
+
+  <section id="work">
+    <h2>Launch films and explainers</h2>
+    <p class="lead">Widescreen pieces for the Palliora DeFi launch, the website and X. Concept, script and motion by me.</p>
+    <div class="grid two">
+      <div class="card wide">
+        <video src="palliora_defi_promo.mp4" poster="palliora_defi_promo.jpg" controls playsinline preload="metadata" aria-label="Palliora DeFi launch promo"></video>
+        <h3>Palliora DeFi launch promo <span class="dur">0:30</span></h3>
+        <p>Launch-day spot: trade privately on Hyperliquid, with every position opened from a new address.</p>
+      </div>
+      <div class="card wide">
+        <video src="palliora_wallet_followers.mp4" poster="palliora_wallet_followers.jpg" controls playsinline preload="metadata" aria-label="Who's watching your wallet"></video>
+        <h3>Who's watching your wallet <span class="dur">0:25</span></h3>
+        <p>Shows how copy-traders track a public Hyperliquid wallet trade by trade, then how Palliora breaks the trail.</p>
+      </div>
+      <div class="card wide">
+        <video src="palliora_selective_disclosure_v4.mp4" poster="palliora_selective_disclosure_v4.jpg" controls playsinline preload="metadata" aria-label="Selective disclosure"></video>
+        <h3>Selective disclosure <span class="dur">0:20</span></h3>
+        <p>Explains view keys: private by default, and you choose what an auditor sees and for how long.</p>
+      </div>
+      <div class="card wide">
+        <video src="palliora_shapelayer_v3.mp4" poster="palliora_shapelayer_v3.jpg" controls playsinline preload="metadata" aria-label="Trading app in motion"></video>
+        <h3>Trading app in motion <span class="dur">0:28</span></h3>
+        <p>Product motion built from the app's own UI: markets, order tickets and fills moving through space.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="feed" id="feed">
+  <div class="wrap">
+    <h2>Made for the feed</h2>
+    <p class="lead">4:5 videos built for phones, where most people saw the launch. Big type, one idea each, readable with the sound off.</p>
+    <div class="grid three">
+      <div class="card tall">
+        <video src="palliora-copy-trading.mp4" poster="palliora-copy-trading.jpg" controls playsinline preload="metadata" aria-label="A fresh account for every trade"></video>
+        <h3>A fresh account for every trade <span class="dur">0:32</span></h3>
+        <p>Phone mock-up explainer: you open a long, and there is nothing for copy-traders to follow.</p>
+      </div>
+      <div class="card tall">
+        <video src="palliora-kinetic-type.mp4" poster="palliora-kinetic-type.jpg" controls playsinline preload="metadata" aria-label="Nothing to follow"></video>
+        <h3>Nothing to follow <span class="dur">0:28</span></h3>
+        <p>Kinetic type piece on copy-traders reading your positions live.</p>
+      </div>
+      <div class="card tall">
+        <video src="palliora-kinetic-type_5.mp4" poster="palliora-kinetic-type_5.jpg" controls playsinline preload="metadata" aria-label="Palliora cuts the link"></video>
+        <h3>Palliora cuts the link <span class="dur">0:32</span></h3>
+        <p>Kinetic type piece: your trades can't be linked back to your wallet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section id="prediction">
+    <h2>Prediction markets: Polymarket and Outcome</h2>
+    <p class="lead">Videos for Polymarket's Pre-IPO perps creator challenge and for Outcome, the HIP-4 prediction market on Hyperliquid.</p>
+    <div class="grid two">
+      <div class="card wide">
+        <video src="polymarket_preipo_v5_16x9.mp4" poster="polymarket_preipo_v5_16x9.jpg" controls playsinline preload="metadata" aria-label="Polymarket Pre-IPO perps"></video>
+        <h3>Polymarket Pre-IPO perps <span class="dur">0:19</span></h3>
+        <p>Creator challenge entry on Polymarket's pre-IPO perps: private-company valuations, with Anduril up 18.8% since Dec 13.</p>
+      </div>
+      <div class="card wide">
+        <video src="outcome_agents.mp4" poster="outcome_agents.jpg" controls playsinline preload="metadata" aria-label="Outcome agents"></video>
+        <h3>Outcome agents <span class="dur">0:14</span></h3>
+        <p>Outcome-style explainer: paste one line and your agent reads the skill and live markets, plans a strategy and shows the order.</p>
+      </div>
+      <div class="card wide">
+        <video src="hip4_volume.mp4" poster="hip4_volume.jpg" controls playsinline preload="metadata" aria-label="HIP-4 volume"></video>
+        <h3>HIP-4 volume <span class="dur">0:14</span></h3>
+        <p>Dark-scene explainer on HIP-4 volume and Outcome's share, built from Outcome's published numbers.</p>
+      </div>
+      <div class="card square">
+        <video src="outcome_cl_pull_to_refresh.mp4" poster="outcome_cl_pull_to_refresh.jpg" controls playsinline preload="metadata" aria-label="Champions League pull to refresh"></video>
+        <h3>Champions League pull to refresh <span class="dur">0:15</span></h3>
+        <p>Square pull-to-refresh video: a globe turns, then tonight's Champions League matches load with Outcome prices. Posted on X.</p>
+      </div>
+      <div class="card square">
+        <video src="outcome_xmas_v4.mp4" poster="outcome_xmas_v4.jpg" controls playsinline preload="metadata" aria-label="Outcome Christmas"></video>
+        <h3>Outcome Christmas <span class="dur">0:15</span></h3>
+        <p>Dark, cinematic Christmas loop: the cap sits on the coin, the phone scrolls holiday NBA and NFL games, and it ends on an Outcome end card. Posted on X.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hyperliquid">
+    <h2>Hyperliquid and trading</h2>
+    <p class="lead">Market stories, explainers and animated data charts on Hyperliquid perps, post-quantum signatures and liquidations.</p>
+    <div class="grid two">
+      <div class="card wide">
+        <video src="ant_perp_16x9.mp4" poster="ant_perp_16x9.jpg" controls playsinline preload="metadata" aria-label="ANT perp on Hyperliquid"></video>
+        <h3>ANT perp on Hyperliquid <span class="dur">0:29</span></h3>
+        <p>The Anthropic (ANT) perp dipped below its $83 IPO price, then ran up. Opens on a newspaper front page and cuts on the beat. Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="pq_hyperliquid.mp4" poster="pq_hyperliquid.jpg" controls playsinline preload="metadata" aria-label="Post-quantum on Hyperliquid"></video>
+        <h3>Post-quantum on Hyperliquid <span class="dur">0:14</span></h3>
+        <p>Explainer on Hyperliquid's signature scheme and the post-quantum proposal: a signature change, not a proof change. Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="liquidation_summary_20s.mp4" poster="liquidation_summary_20s.jpg" controls playsinline preload="metadata" aria-label="Liquidations since Bitcoin's high"></video>
+        <h3>Liquidations since Bitcoin's high <span class="dur">0:20</span></h3>
+        <p>Summary video for an X thread on the liquidations since Bitcoin's $126k high. Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="coinglass_24h.mp4" poster="coinglass_24h.jpg" controls playsinline preload="metadata" aria-label="CoinGlass 24h liquidations"></video>
+        <h3>CoinGlass 24h liquidations <span class="dur">0:16</span></h3>
+        <p>Edited screen recording of the CoinGlass liquidation heatmap, cropped to the heatmap and totals panel.</p>
+      </div>
+      <div class="card wide">
+        <video src="hl_monthly_liquidations_gif.mp4" poster="hl_monthly_liquidations_gif.jpg" controls playsinline preload="metadata" aria-label="Hyperliquid monthly liquidations"></video>
+        <h3>Hyperliquid monthly liquidations <span class="dur">0:07</span></h3>
+        <p>Animated chart of Hyperliquid's monthly liquidations, made for the liquidations article.</p>
+      </div>
+      <div class="card wide">
+        <video src="btc_postquantum_gif.mp4" poster="btc_postquantum_gif.jpg" controls playsinline preload="metadata" aria-label="BTC on Hyperliquid, 3 Dec drop"></video>
+        <h3>BTC on Hyperliquid, 3 Dec drop <span class="dur">0:06</span></h3>
+        <p>Animated price chart of BTC on Hyperliquid around the 3 Dec post-quantum selloff, made for the article.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ecosystem">
+    <h2>Markets.xyz and Elysium</h2>
+    <p class="lead">Product and ecosystem videos for markets.xyz by Kinetiq and for Elysium and its Montra launchpad.</p>
+    <div class="grid two">
+      <div class="card wide">
+        <video src="markets_xyz.mp4" poster="markets_xyz.jpg" controls playsinline preload="metadata" aria-label="markets.xyz"></video>
+        <h3>markets.xyz <span class="dur">0:18</span></h3>
+        <p>Product video for markets.xyz by Kinetiq: public trader stats, push-through transitions and light strands, ending on "every market. one feed." Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="elysium_3_weeks.mp4" poster="elysium_3_weeks.jpg" controls playsinline preload="metadata" aria-label="Elysium in 3 weeks"></video>
+        <h3>Elysium in 3 weeks <span class="dur">0:29</span></h3>
+        <p>Elysium's first three weeks on HyperEVM: daily transactions and a "3 weeks vs 21 months" comparison, in the Palliora style with Elysium teal. Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="montra_10s.mp4" poster="montra_10s.jpg" controls playsinline preload="metadata" aria-label="Montra launches"></video>
+        <h3>Montra launches <span class="dur">0:10</span></h3>
+        <p>10-second piece on 120,000+ launches on Montra, Elysium's launchpad. Posted on X.</p>
+      </div>
+      <div class="card wide">
+        <video src="elysium_mode.mp4" poster="elysium_mode.jpg" controls playsinline preload="metadata" aria-label="Elysium Mode loop"></video>
+        <h3>Elysium Mode loop <span class="dur">0:08</span></h3>
+        <p>Short loop: "ELYSIUM MODE" slams in over a warp-speed tunnel in Elysium teal.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="other">
+      <div class="card wide">
+        <video src="halo_reply.mp4" poster="halo_reply.jpg" controls playsinline preload="metadata" aria-label="Game-menu reply video for X"></video>
+      </div>
+      <div>
+        <h2>Other work</h2>
+        <p class="lead">A 10-second reply video for X, styled as a console game menu. Quick turnaround pieces like this keep the account part of the conversation.</p>
+        <div class="card"><h3>Game-menu reply <span class="dur">0:10</span></h3><p>Reply video for X.</p></div>
+      </div>
+    </div>
+
+    <div class="craft">
+      <div><h3>Concept and script</h3><p>Turning privacy, zero-knowledge proofs and DeFi into one clear idea per video.</p></div>
+      <div><h3>Motion and edit</h3><p>Kinetic type, product UI animation, archive edits and sound, delivered for web and X.</p></div>
+      <div><h3>AI in the workflow</h3><p>Claude and Grok for scripting, research and prototyping ideas before they go to motion.</p></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <span>Business Strategy Specialist, Growth, Marketing &amp; Research at Palliora. Open to remote roles in crypto and AI.</span>
+    <div class="links">
+      <a class="btn" href="https://www.linkedin.com/in/vignarth-gowda-1692791a3/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://x.com/Kaizen_010" target="_blank" rel="noopener">X</a>
+      <a class="btn ghost" href="mailto:vignarth@gmail.com">vignarth@gmail.com</a>
+    </div>
+  </footer>
+</div>
+<script>
+  // Pause other videos when one starts playing.
+  document.querySelectorAll('video').forEach(v => v.addEventListener('play', () => {
+    document.querySelectorAll('video').forEach(o => { if (o !== v) o.pause(); });
+  }));
+</script>
+</body>
+</html>
